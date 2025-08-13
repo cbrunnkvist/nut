@@ -723,6 +723,8 @@
 "Legrand"	"ups"	"4"	"WHAD HE 1000"	"Serial"	"metasys"
 "Legrand"	"ups"	"4"	"WHAD HE 1500"	"Serial"	"metasys"
 
+"Linux"	"ups"	"3"	"System battery via UPower"	""	"linux-upower port=/org/freedesktop/UPower/devices/battery_BAT0"
+
 "Lestar"	"ups"	"2"	"MD-800E"	""	"blazer_ser"
 
 "Lexis"	"ups"	"2"	"X-Power Tigra 1kVA"	""	"blazer_ser or bestups"

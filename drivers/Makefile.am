@@ -67,10 +67,7 @@ endif HAVE_LIBREGEX
 # a build scenario without this driver (it is in a different dependency)
 # NOTE: Must be defaulted with EXEEXT to avoid rewrites by automake parser
 # which defeat the purpose of it being optionally built via `make all/drivers`
-# in top level.
-NUTSW_DRIVERLIST_DUMMY_UPS = dummy-ups$(EXEEXT)
-NUTSW_DRIVERLIST = $(NUTSW_DRIVERLIST_DUMMY_UPS) \
- clone clone-outlet failover apcupsd-ups skel
+# in top level.NUTSW_DRIVERLIST_DUMMY_UPS = dummy-ups$(EXEEXT)NUTSW_DRIVERLIST = $(NUTSW_DRIVERLIST_DUMMY_UPS)  clone clone-outlet failover apcupsd-ups skel linux-upower
 SERIAL_DRIVERLIST = al175 bcmxcp belkin belkinunv bestfcom	\
  bestfortress bestuferrups bestups etapro everups 	\
  gamatronic genericups isbmex liebert liebert-esp2 liebert-gxe masterguard metasys	\
